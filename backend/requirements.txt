@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pydantic
+pydantic-settings
+celery
+redis
+python-multipart
+PyJWT
+passlib[bcrypt]
+python-docx
+pdfplumber
+sentence-transformers
+spacy

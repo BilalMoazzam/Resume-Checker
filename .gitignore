@@ -1,0 +1,73 @@
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Python / Backend
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+backend/venv/
+backend/env/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Python environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# -----------------------------
+# Node / React Frontend
+# -----------------------------
+node_modules/
+frontend/node_modules/
+
+# Build folders
+build/
+dist/
+frontend/build/
+.next/
+frontend/.next/
+
+# npm / yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# -----------------------------
+# IDE files
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# Git
+# -----------------------------
+*.swp
+*.swo
+
+# -----------------------------
+# Testing
+# -----------------------------
+coverage/
+.pytest_cache/
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.sqlite3
+*.db
